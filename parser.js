@@ -7,7 +7,7 @@ const TOP = "top"
 const AVERAGE = "average"
 const GRAPH = "graph"
 
-const FILE_TO_PARSE = "fuller.csv"
+const FILE_TO_PARSE = "data/something.csv"
 const QUESTION = 21
 const METHOD = GRAPH
 
